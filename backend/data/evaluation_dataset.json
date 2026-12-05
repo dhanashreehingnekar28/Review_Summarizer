@@ -1,0 +1,218 @@
+[
+  {
+    "review_text": "The room was spotless and the bed was super comfortable.",
+    "rating": 5,
+    "expected_sentiment": "Positive",
+    "expected_themes": [
+      "Cleanliness"
+    ]
+  },
+  {
+    "review_text": "Terrible experience. The bathroom was dirty and smelled awful.",
+    "rating": 1,
+    "expected_sentiment": "Negative",
+    "expected_themes": [
+      "Cleanliness"
+    ]
+  },
+  {
+    "review_text": "Breakfast was delicious and the waiter was very polite and helpful.",
+    "rating": 5,
+    "expected_sentiment": "Positive",
+    "expected_themes": [
+      "Food Quality",
+      "Staff Behaviour"
+    ]
+  },
+  {
+    "review_text": "Food arrived cold after waiting 50 minutes. Very disappointing.",
+    "rating": 2,
+    "expected_sentiment": "Negative",
+    "expected_themes": [
+      "Food Quality",
+      "Customer Service"
+    ]
+  },
+  {
+    "review_text": "The location is great, right next to the station, though the room was average.",
+    "rating": 3,
+    "expected_sentiment": "Neutral",
+    "expected_themes": [
+      "Location"
+    ]
+  },
+  {
+    "review_text": "Overpriced hotel with slow Wi-Fi and broken air conditioning.",
+    "rating": 1,
+    "expected_sentiment": "Negative",
+    "expected_themes": [
+      "Pricing",
+      "Facilities"
+    ]
+  },
+  {
+    "review_text": "Friendly reception staff made check-in smooth and welcoming.",
+    "rating": 5,
+    "expected_sentiment": "Positive",
+    "expected_themes": [
+      "Staff Behaviour",
+      "Customer Service"
+    ]
+  },
+  {
+    "review_text": "Room service was prompt and the soup was hot and tasty.",
+    "rating": 4,
+    "expected_sentiment": "Positive",
+    "expected_themes": [
+      "Room Service",
+      "Food Quality"
+    ]
+  },
+  {
+    "review_text": "Stained towels and dust on the nightstand. Needs better housekeeping.",
+    "rating": 2,
+    "expected_sentiment": "Negative",
+    "expected_themes": [
+      "Cleanliness"
+    ]
+  },
+  {
+    "review_text": "Decent stay overall. Nothing to complain about, nothing special either.",
+    "rating": 3,
+    "expected_sentiment": "Neutral",
+    "expected_themes": [
+      "Overall Experience"
+    ]
+  },
+  {
+    "review_text": "The pool and gym facilities were well-maintained and clean.",
+    "rating": 5,
+    "expected_sentiment": "Positive",
+    "expected_themes": [
+      "Facilities",
+      "Cleanliness"
+    ]
+  },
+  {
+    "review_text": "Rude manager refused to listen to our complaint about the noisy room.",
+    "rating": 1,
+    "expected_sentiment": "Negative",
+    "expected_themes": [
+      "Staff Behaviour",
+      "Customer Service"
+    ]
+  },
+  {
+    "review_text": "Good value for money given the central location.",
+    "rating": 4,
+    "expected_sentiment": "Positive",
+    "expected_themes": [
+      "Pricing",
+      "Location"
+    ]
+  },
+  {
+    "review_text": "The pasta was burnt and the bill was way too expensive.",
+    "rating": 1,
+    "expected_sentiment": "Negative",
+    "expected_themes": [
+      "Food Quality",
+      "Pricing"
+    ]
+  },
+  {
+    "review_text": "Check-in was okay, room was fine, breakfast was standard.",
+    "rating": 3,
+    "expected_sentiment": "Neutral",
+    "expected_themes": [
+      "Customer Service",
+      "Food Quality"
+    ]
+  },
+  {
+    "review_text": "Amazing view from the balcony and super quiet at night.",
+    "rating": 5,
+    "expected_sentiment": "Positive",
+    "expected_themes": [
+      "Location"
+    ]
+  },
+  {
+    "review_text": "Elevator was out of service and parking was a nightmare.",
+    "rating": 2,
+    "expected_sentiment": "Negative",
+    "expected_themes": [
+      "Facilities"
+    ]
+  },
+  {
+    "review_text": "Courteous staff and spotless dining area. Will definitely return!",
+    "rating": 5,
+    "expected_sentiment": "Positive",
+    "expected_themes": [
+      "Staff Behaviour",
+      "Cleanliness"
+    ]
+  },
+  {
+    "review_text": "Room service forgot half our order and took an hour.",
+    "rating": 2,
+    "expected_sentiment": "Negative",
+    "expected_themes": [
+      "Room Service",
+      "Customer Service"
+    ]
+  },
+  {
+    "review_text": "Great food, though the restaurant was a bit pricey.",
+    "rating": 4,
+    "expected_sentiment": "Positive",
+    "expected_themes": [
+      "Food Quality",
+      "Pricing"
+    ]
+  },
+  {
+    "review_text": "Not bad, not great. The bed was firm and Wi-Fi worked.",
+    "rating": 3,
+    "expected_sentiment": "Neutral",
+    "expected_themes": [
+      "Facilities"
+    ]
+  },
+  {
+    "review_text": "Oh great, another cold shower and a leaking sink. Just what I paid for.",
+    "rating": 1,
+    "expected_sentiment": "Negative",
+    "expected_themes": [
+      "Facilities",
+      "Pricing"
+    ]
+  },
+  {
+    "review_text": "Clean rooms and helpful concierge who booked our cab.",
+    "rating": 5,
+    "expected_sentiment": "Positive",
+    "expected_themes": [
+      "Cleanliness",
+      "Staff Behaviour"
+    ]
+  },
+  {
+    "review_text": "The lobby smelled fresh, but the bedroom carpet was stained.",
+    "rating": 2,
+    "expected_sentiment": "Negative",
+    "expected_themes": [
+      "Cleanliness"
+    ]
+  },
+  {
+    "review_text": "Average hotel for a quick business trip. Good location.",
+    "rating": 3,
+    "expected_sentiment": "Neutral",
+    "expected_themes": [
+      "Location",
+      "Overall Experience"
+    ]
+  }
+]
