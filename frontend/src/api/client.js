@@ -1,4 +1,7 @@
-const BASE = (import.meta.env.VITE_API_URL || '') + '/api';
+const BASE = (
+  import.meta.env.VITE_API_BASE_URL ||
+  'https://review-summarizer-backend-3th8.onrender.com/api'
+).replace(/\/$/, '');
 
 export function getToken() {
   return localStorage.getItem('guestbook_token');
