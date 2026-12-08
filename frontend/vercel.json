@@ -1,6 +1,9 @@
-﻿{
+
+{
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://review-summarizer-backend-3th8.onrender.com/api/:path*" },
-    { "source": "/((?!api/).*)", "destination": "/index.html" }
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ]
 }
